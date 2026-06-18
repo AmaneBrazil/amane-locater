@@ -10,8 +10,23 @@ import MapHandler from "./MapHander";
 import useMarkers from '../../Hooks/useMarkers';
 import useUserLocation from "../../Hooks/useUserLocation";
 
+import L from 'leaflet';
+import markerIcon from 'leaflet/dist/images/marker-icon.png';
+import markerIcon2x from 'leaflet/dist/images/marker-icon-2x.png';
+import markerShadow from 'leaflet/dist/images/marker-shadow.png';
+
 import './Map.css';
 import 'leaflet/dist/leaflet.css';
+
+const defaultIcon = L.icon({
+    iconUrl: markerIcon,
+    iconRetinaUrl: markerIcon2x,
+    shadowUrl: markerShadow,
+    iconSize: [25, 41],
+    iconAnchor: [12, 41],
+    popupAnchor: [1, -34],
+    shadowSize: [41, 41]
+});
 
 function Map() {
     const { markers, pendingMarker } = useMarkers();
@@ -41,7 +56,7 @@ function Map() {
                 <MapHandler />
                 {
                     markers.map(marker => (
-                        <Marker position={[marker.lat, marker.lng]} key={marker.id} >
+                        <Marker position={[marker.lat, marker.lng]} icon={defaultIcon} key={marker.id} >
                             <Popup>
                                 <p><b>{marker.title}</b></p>
                                 <p>Categoria: {marker.category?.value ?? 'N/A'}</p>
