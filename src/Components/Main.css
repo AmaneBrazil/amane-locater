@@ -1,0 +1,48 @@
+:root {
+  --border: #e5e4e7;
+  --background: #e5e4e7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --border: #2e303a;
+    --background: #303240;
+  }
+}
+
+.main-map-body {
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    height: 70vh;
+    min-height: 500px;
+    margin: 0 auto;
+    padding: 15px 5px;
+    text-align: center;
+    border-radius: 15px;
+    border-inline: 1px solid var(--border);
+    background-color: var(--background);
+}
+
+.main-map-body .map {
+    flex: 1;
+}
+
+@media screen and (max-width: 600px) {
+    .main-map-body {
+        width: 100%;
+        height: auto;
+        padding: 0;
+        flex-direction: column;
+        border-radius: 0;
+    }
+
+    .main-map-body > * {
+        height: 50vh;
+        min-height: 500px;
+    }
+
+    .main-map-body .map {
+        flex: none;
+    }
+}

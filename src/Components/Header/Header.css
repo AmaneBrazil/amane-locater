@@ -1,0 +1,49 @@
+.header {
+    display: flex;
+    width: 100%;
+    margin: 0 auto;
+    padding-bottom: 10px;
+    max-width: 800px;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222;
+}
+
+@media screen and (max-width: 600px) {
+    .header {
+        flex-direction: column;
+    }
+}
+
+.header > * {
+    text-align: center;
+}
+
+.header h1 {
+    padding: 0.4em;
+    margin: 0.4em;
+    font-size: 1.6em;
+}
+
+.header .header-links {
+    font-size: 1.7em;
+    background-color: #333;
+    padding: 8px 2px;
+    border-radius: 5px;
+    height: 100%;
+}
+
+.header .header-links a > * {
+    background-color: aliceblue;
+    cursor: pointer;
+    color: black;
+    padding: 12px 12px;
+    margin: 0 10px;
+    border-radius: 20px;
+    transition: all 0.5s;
+}
+
+.header .header-links a > *:hover {
+    background-color: #333;
+    color: #ddd;
+}

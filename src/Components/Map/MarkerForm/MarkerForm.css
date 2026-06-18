@@ -1,0 +1,63 @@
+.marker-form {
+    min-width: 200px;
+    max-width: 300px;
+    margin: 0 10px;
+}
+
+.marker-form > * {
+    font-size: 0.7em;
+    color: white;
+}
+
+.marker-form p {
+    text-align: left;
+}
+
+.marker-form .form-coords {
+    background-color: #222;
+    padding: 5px;
+    border: 1px solid #666;
+}
+
+.marker-form .form-title {
+    font-size: 0.85em;
+}
+
+.marker-form label {
+    font-weight: bold;
+    font-size: 1.2em;
+
+}
+
+.marker-form .section-form {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 20px 0;
+}
+
+.marker-form .section-form input, .marker-form .section-form select, .marker-form .section-form textarea{
+    padding: 5px 3px;
+}
+
+.marker-form .button-div {
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.marker-form .button-div button {
+    cursor: pointer;
+    padding: 5px;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 600px) {
+    .main-map-body .marker-form {
+        margin: 0 auto;
+        min-height: auto;
+        height: unset;
+    }
+}

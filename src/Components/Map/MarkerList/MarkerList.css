@@ -1,0 +1,44 @@
+.marker-list {
+    color: #ddd;
+    background-color: #252538;
+    margin: 0;
+    padding: 0;
+    background-image: url("https://i.ytimg.com/vi/VaFcEaoXtzY/maxresdefault.jpg");
+    background-position: center;
+    background-size: cover;
+    mask-repeat: no-repeat;
+    overflow-y: scroll;
+    height: 100%;
+}
+
+.marker-list > li {
+    min-width: 300px;
+    list-style: none;
+    cursor: pointer;
+    padding: 10px 10px;
+    font-weight: bold;
+    transition: all 0.5s ease;
+    border-bottom: 1px solid #ddd;
+    background-color: #252556D3;
+    text-align: start;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.marker-list > li:hover {
+    background-color: #252556;
+}
+
+.marker-list > li span {
+    font-size: 0.8em;
+}
+
+.marker-list > li svg {
+    font-size: 1.2em;
+}
+
+.marker-list > li svg:hover {
+    color: #F87;
+}
